@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>William Harris Map Illustration</title>
+<meta name="description" content="William Harris is a map illustrator specializing in pictorial and isometric maps for corporate and university campuses, historic districts, and hospitality properties.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Layout idea: navy map-room header with ghosted contours and compass, warm paper body, galleries that keep each map's true proportions. */
+  --navy:#1F3864; --navy-deep:#14294a; --ink:#22262e; --muted:#4f5560;
+  --paper:#f7f5ef; --card:#ffffff; --line:#dcd7c9; --gold:#c98a3a; --gold-soft:#e9c48a;
+  --display:"Fraunces",Georgia,"Times New Roman",serif;
+  --body:"Source Sans 3","Segoe UI",-apple-system,Helvetica,Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font-family:var(--body);font-size:19px;line-height:1.65;color:var(--ink);background:var(--paper) url(img/contours-navy.svg) center top/cover fixed}
+a{color:var(--navy)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="compass" viewBox="0 0 400 400"><circle cx="200" cy="200" r="190" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="200" cy="200" r="170" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="200" cy="200" r="118" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 6"/><line x1="200.0" y1="30.0" x2="200.0" y2="10.0" stroke="currentColor" stroke-width="2"/><line x1="214.8" y1="30.6" x2="215.7" y2="20.7" stroke="currentColor" stroke-width="1"/><line x1="229.5" y1="32.6" x2="231.3" y2="22.7" stroke="currentColor" stroke-width="1"/><line x1="244.0" y1="35.8" x2="249.2" y2="16.5" stroke="currentColor" stroke-width="1"/><line x1="258.1" y1="40.3" x2="261.6" y2="30.9" stroke="currentColor" stroke-width="1"/><line x1="271.8" y1="45.9" x2="276.1" y2="36.9" stroke="currentColor" stroke-width="1"/><line x1="285.0" y1="52.8" x2="295.0" y2="35.5" stroke="currentColor" stroke-width="1"/><line x1="297.5" y1="60.7" x2="303.2" y2="52.6" stroke="currentColor" stroke-width="1"/><line x1="309.3" y1="69.8" x2="315.7" y2="62.1" stroke="currentColor" stroke-width="1"/><line x1="320.2" y1="79.8" x2="334.4" y2="65.6" stroke="currentColor" stroke-width="2"/><line x1="330.2" y1="90.7" x2="337.9" y2="84.3" stroke="currentColor" stroke-width="1"/><line x1="339.3" y1="102.5" x2="347.4" y2="96.8" stroke="currentColor" stroke-width="1"/><line x1="347.2" y1="115.0" x2="364.5" y2="105.0" stroke="currentColor" stroke-width="1"/><line x1="354.1" y1="128.2" x2="363.1" y2="123.9" stroke="currentColor" stroke-width="1"/><line x1="359.7" y1="141.9" x2="369.1" y2="138.4" stroke="currentColor" stroke-width="1"/><line x1="364.2" y1="156.0" x2="383.5" y2="150.8" stroke="currentColor" stroke-width="1"/><line x1="367.4" y1="170.5" x2="377.3" y2="168.7" stroke="currentColor" stroke-width="1"/><line x1="369.4" y1="185.2" x2="379.3" y2="184.3" stroke="currentColor" stroke-width="1"/><line x1="370.0" y1="200.0" x2="390.0" y2="200.0" stroke="currentColor" stroke-width="2"/><line x1="369.4" y1="214.8" x2="379.3" y2="215.7" stroke="currentColor" stroke-width="1"/><line x1="367.4" y1="229.5" x2="377.3" y2="231.3" stroke="currentColor" stroke-width="1"/><line x1="364.2" y1="244.0" x2="383.5" y2="249.2" stroke="currentColor" stroke-width="1"/><line x1="359.7" y1="258.1" x2="369.1" y2="261.6" stroke="currentColor" stroke-width="1"/><line x1="354.1" y1="271.8" x2="363.1" y2="276.1" stroke="currentColor" stroke-width="1"/><line x1="347.2" y1="285.0" x2="364.5" y2="295.0" stroke="currentColor" stroke-width="1"/><line x1="339.3" y1="297.5" x2="347.4" y2="303.2" stroke="currentColor" stroke-width="1"/><line x1="330.2" y1="309.3" x2="337.9" y2="315.7" stroke="currentColor" stroke-width="1"/><line x1="320.2" y1="320.2" x2="334.4" y2="334.4" stroke="currentColor" stroke-width="2"/><line x1="309.3" y1="330.2" x2="315.7" y2="337.9" stroke="currentColor" stroke-width="1"/><line x1="297.5" y1="339.3" x2="303.2" y2="347.4" stroke="currentColor" stroke-width="1"/><line x1="285.0" y1="347.2" x2="295.0" y2="364.5" stroke="currentColor" stroke-width="1"/><line x1="271.8" y1="354.1" x2="276.1" y2="363.1" stroke="currentColor" stroke-width="1"/><line x1="258.1" y1="359.7" x2="261.6" y2="369.1" stroke="currentColor" stroke-width="1"/><line x1="244.0" y1="364.2" x2="249.2" y2="383.5" stroke="currentColor" stroke-width="1"/><line x1="229.5" y1="367.4" x2="231.3" y2="377.3" stroke="currentColor" stroke-width="1"/><line x1="214.8" y1="369.4" x2="215.7" y2="379.3" stroke="currentColor" stroke-width="1"/><line x1="200.0" y1="370.0" x2="200.0" y2="390.0" stroke="currentColor" stroke-width="2"/><line x1="185.2" y1="369.4" x2="184.3" y2="379.3" stroke="currentColor" stroke-width="1"/><line x1="170.5" y1="367.4" x2="168.7" y2="377.3" stroke="currentColor" stroke-width="1"/><line x1="156.0" y1="364.2" x2="150.8" y2="383.5" stroke="currentColor" stroke-width="1"/><line x1="141.9" y1="359.7" x2="138.4" y2="369.1" stroke="currentColor" stroke-width="1"/><line x1="128.2" y1="354.1" x2="123.9" y2="363.1" stroke="currentColor" stroke-width="1"/><line x1="115.0" y1="347.2" x2="105.0" y2="364.5" stroke="currentColor" stroke-width="1"/><line x1="102.5" y1="339.3" x2="96.8" y2="347.4" stroke="currentColor" stroke-width="1"/><line x1="90.7" y1="330.2" x2="84.3" y2="337.9" stroke="currentColor" stroke-width="1"/><line x1="79.8" y1="320.2" x2="65.6" y2="334.4" stroke="currentColor" stroke-width="2"/><line x1="69.8" y1="309.3" x2="62.1" y2="315.7" stroke="currentColor" stroke-width="1"/><line x1="60.7" y1="297.5" x2="52.6" y2="303.2" stroke="currentColor" stroke-width="1"/><line x1="52.8" y1="285.0" x2="35.5" y2="295.0" stroke="currentColor" stroke-width="1"/><line x1="45.9" y1="271.8" x2="36.9" y2="276.1" stroke="currentColor" stroke-width="1"/><line x1="40.3" y1="258.1" x2="30.9" y2="261.6" stroke="currentColor" stroke-width="1"/><line x1="35.8" y1="244.0" x2="16.5" y2="249.2" stroke="currentColor" stroke-width="1"/><line x1="32.6" y1="229.5" x2="22.7" y2="231.3" stroke="currentColor" stroke-width="1"/><line x1="30.6" y1="214.8" x2="20.7" y2="215.7" stroke="currentColor" stroke-width="1"/><line x1="30.0" y1="200.0" x2="10.0" y2="200.0" stroke="currentColor" stroke-width="2"/><line x1="30.6" y1="185.2" x2="20.7" y2="184.3" stroke="currentColor" stroke-width="1"/><line x1="32.6" y1="170.5" x2="22.7" y2="168.7" stroke="currentColor" stroke-width="1"/><line x1="35.8" y1="156.0" x2="16.5" y2="150.8" stroke="currentColor" stroke-width="1"/><line x1="40.3" y1="141.9" x2="30.9" y2="138.4" stroke="currentColor" stroke-width="1"/><line x1="45.9" y1="128.2" x2="36.9" y2="123.9" stroke="currentColor" stroke-width="1"/><line x1="52.8" y1="115.0" x2="35.5" y2="105.0" stroke="currentColor" stroke-width="1"/><line x1="60.7" y1="102.5" x2="52.6" y2="96.8" stroke="currentColor" stroke-width="1"/><line x1="69.8" y1="90.7" x2="62.1" y2="84.3" stroke="currentColor" stroke-width="1"/><line x1="79.8" y1="79.8" x2="65.6" y2="65.6" stroke="currentColor" stroke-width="2"/><line x1="90.7" y1="69.8" x2="84.3" y2="62.1" stroke="currentColor" stroke-width="1"/><line x1="102.5" y1="60.7" x2="96.8" y2="52.6" stroke="currentColor" stroke-width="1"/><line x1="115.0" y1="52.8" x2="105.0" y2="35.5" stroke="currentColor" stroke-width="1"/><line x1="128.2" y1="45.9" x2="123.9" y2="36.9" stroke="currentColor" stroke-width="1"/><line x1="141.9" y1="40.3" x2="138.4" y2="30.9" stroke="currentColor" stroke-width="1"/><line x1="156.0" y1="35.8" x2="150.8" y2="16.5" stroke="currentColor" stroke-width="1"/><line x1="170.5" y1="32.6" x2="168.7" y2="22.7" stroke="currentColor" stroke-width="1"/><line x1="185.2" y1="30.6" x2="184.3" y2="20.7" stroke="currentColor" stroke-width="1"/><polygon points="306.1,93.9 228.0,200.0 306.1,306.1 200.0,228.0 93.9,306.1 172.0,200.0 93.9,93.9 200.0,172.0" fill="currentColor" fill-opacity=".55"/><polygon points="200.0,32.0 218.4,181.6 368.0,200.0 218.4,218.4 200.0,368.0 181.6,218.4 32.0,200.0 181.6,181.6" fill="currentColor"/><circle cx="200" cy="200" r="9" fill="#c98a3a"/><text x="200" y="44" text-anchor="middle" font-family="Georgia,serif" font-size="30" font-weight="700" fill="currentColor">N</text></symbol>
+  <symbol id="logo" viewBox="0 0 64 64">
+    <circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="2.2"/>
+    <polygon points="32,5 36.5,32 32,59 27.5,32" fill="currentColor" fill-opacity=".22"/>
+    <polygon points="5,32 32,27.5 59,32 32,36.5" fill="currentColor" fill-opacity=".22"/>
+    <path d="M32 1.5 35 8 29 8Z" fill="#c98a3a"/>
+    <text x="32" y="40.5" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="23" font-weight="700" letter-spacing="-1.2" fill="currentColor">WH</text>
+  </symbol>
+</svg>
+
+<header class="top">
+<style>
+  .top{position:sticky;top:0;z-index:50;background:var(--navy-deep);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
+  .top-in{max-width:1240px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}
+  .brand svg{width:46px;height:46px;flex:none}
+  .brand-name{font-family:var(--display);font-size:22px;font-weight:600;line-height:1.1}
+  .brand-role{display:block;font-family:var(--body);font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-soft);margin-top:3px}
+  .top nav{display:flex;gap:26px;flex-wrap:nowrap;justify-content:flex-end}
+  .top nav a{color:#fff;text-decoration:none;font-size:15px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:6px 0;border-bottom:2px solid transparent}
+  .top nav a:hover{border-bottom-color:var(--gold)}
+  @media (max-width:760px){.top nav a.opt{display:none}.brand-role{display:none}.top nav{gap:18px}.brand-name{font-size:19px;white-space:nowrap}.brand svg{width:40px;height:40px}}
+</style>
+  <div class="top-in">
+    <a class="brand" href="#top" aria-label="William Harris, home"><svg aria-hidden="true"><use href="#logo"/></svg><span class="brand-name">William Harris<span class="brand-role">Map Illustration</span></span></a>
+    <nav aria-label="Sections"><a href="#about">About</a><a class="opt" href="#corporate">Campus</a><a class="opt" href="#districts">Districts</a><a class="opt" href="#hospitality">Hospitality</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+<style>
+  .hero{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--navy) 0%,var(--navy-deep) 100%);color:#fff;padding:72px 24px 80px}
+  .hero::before{content:"";position:absolute;inset:0;background:url(img/contours-light.svg) center/cover no-repeat;pointer-events:none}
+  .hero-compass{position:absolute;right:-90px;top:50%;width:620px;height:620px;transform:translateY(-50%);color:#fff;opacity:.13;pointer-events:none}
+  .hero-in{position:relative;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+  .eyebrow{margin:0 0 14px;font-size:15px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-soft)}
+  .hero h1{margin:0 0 18px;font-family:var(--display);font-weight:600;font-size:clamp(42px,6vw,72px);line-height:1.04;letter-spacing:-.01em;text-wrap:balance}
+  .lead{margin:0 0 14px;font-size:clamp(21px,2.2vw,25px);line-height:1.5;color:#e4eaf6;max-width:30em}
+  .tag{margin:0 0 28px;font-size:18px;color:#b9c6e0}
+  .contact{display:flex;flex-wrap:wrap;gap:12px 28px;margin:0;padding:0;list-style:none;font-size:19px}
+  .contact a{color:#fff;text-decoration:none;border-bottom:2px solid var(--gold)}
+  .contact span{color:#b9c6e0;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;display:block;margin-bottom:2px}
+  .photo{margin:0;justify-self:center;max-width:520px;width:100%}
+  .photo img{display:block;width:100%;height:auto;border:8px solid #fff;border-radius:4px;box-shadow:0 22px 50px rgba(0,0,0,.45)}
+  .photo figcaption{margin-top:14px;font-size:17px;color:#cdd7ec;font-style:italic;text-align:center}
+  @media (max-width:900px){.hero{padding:48px 20px 56px}.hero-in{grid-template-columns:1fr;gap:36px}.hero-compass{width:420px;height:420px;right:-120px;top:70%}}
+</style>
+  <svg class="hero-compass" aria-hidden="true" focusable="false"><use href="#compass"/></svg>
+  <div class="hero-in">
+    <div>
+      <p class="eyebrow">Map Illustrator &middot; Pictorial &amp; Isometric Cartography &middot; 8+ Years</p>
+      <h1>William Harris</h1>
+      <p class="lead">I turn aerial photos, blueprints and site data into illustrated maps that people enjoy reading and can find their way with.</p>
+      <p class="tag">Based in the Detroit area. Available for contract and full-time work.</p>
+      <ul class="contact" id="contact">
+        <li><span>Phone</span>734-564-9965</li>
+        <li><span>Email</span><a href="mailto:will@williamharrismaps.com">will@williamharrismaps.com</a></li>
+      </ul>
+    </div>
+    <figure class="photo">
+      <img src="img/will-at-work.jpg" width="1800" height="1350" alt="William Harris at his laptop, working on an illustrated campus map">
+      <figcaption>At the desk, working on an illustrated campus map.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="about" id="about" aria-labelledby="h-about">
+<style>
+  .about{max-width:1240px;margin:0 auto;padding:72px 24px 8px;display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:start}
+  .about h2{font-family:var(--display);font-size:clamp(30px,3.6vw,42px);line-height:1.15;color:var(--navy);margin:0 0 18px;text-wrap:balance}
+  .about p{margin:0 0 18px}
+  .about p.big{font-size:22px;line-height:1.55}
+  .glance{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:10px;padding:8px 26px 14px;box-shadow:0 1px 3px rgba(20,41,74,.07)}
+  .glance h3{margin:18px 0 4px;font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .glance p{margin:0;font-size:19px;line-height:1.45}
+  .glance p+h3{margin-top:18px}
+  @media (max-width:900px){.about{grid-template-columns:1fr;gap:32px;padding-top:52px}}
+</style>
+  <div>
+    <h2 id="h-about">Maps made by hand, built to work</h2>
+    <p class="big">I'm a fine artist with gallery experience and a 3D background, and I bring that hand-made sensibility to illustrated maps. I work in Adobe Illustrator and Photoshop, building layered vector artwork from aerial photography, architectural drawings and client site data, so a single map can serve print and interactive digital formats.</p>
+    <p>None of this work happens alone. I worked as a lead production artist and key team member alongside two key cartographic illustrators in the field, Michael Karpovage of Karpovage Creative, Inc. and Jean-Louis Rheault of JLR Maps, Inc. Together we produced these highly popular mapping styles, including best-selling illustrated tourism maps.</p>
+    <p>The maps below are team projects. Design and layout credit is shared with the studios and artists named here.</p>
+  </div>
+  <aside class="glance" aria-label="At a glance">
+    <h3>Role</h3><p>Lead Production Artist, Karpovage Creative, Inc.</p>
+    <h3>Worked closely with</h3><p>Michael Karpovage<br>Jean-Louis Rheault</p>
+    <h3>Studios</h3><p>Karpovage Creative, Inc.<br>JLR Maps, Inc.</p>
+    <h3>Tools</h3><p>Adobe Illustrator, Adobe Photoshop</p>
+    <h3>Delivered as</h3><p>Layered vector artwork for print and interactive</p>
+  </aside>
+</section>
+
+<section class="work" id="corporate" aria-labelledby="h-corporate">
+  <style>
+    .work{max-width:1240px;margin:0 auto;padding:64px 24px 8px}
+    .work-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-bottom:2px solid var(--navy);padding-bottom:12px}
+    .work-head h2{font-family:var(--display);font-size:clamp(28px,3.4vw,38px);line-height:1.15;color:var(--navy);margin:0;text-wrap:balance}
+    .count{flex:none;font-size:16px;font-weight:600;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:99px;padding:4px 14px}
+    .work-blurb{font-size:19px;color:var(--muted);max-width:68ch;margin:16px 0 30px}
+    .gallery{columns:3 340px;column-gap:28px}
+    .card{break-inside:avoid;margin:0 0 28px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 1px 3px rgba(20,41,74,.07);transition:box-shadow .15s ease,transform .15s ease}
+    .card:hover{box-shadow:0 10px 26px rgba(20,41,74,.16);transform:translateY(-3px)}
+    .thumb{display:block;width:100%;padding:0;border:0;background:#ece8dc;cursor:zoom-in}
+    .thumb img{display:block;width:100%;height:auto}
+    .thumb:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+    .card figcaption{display:flex;flex-direction:column;gap:2px;padding:14px 18px 18px;border-top:3px solid var(--gold)}
+    .card-title{font-family:var(--display);font-weight:600;font-size:20px;line-height:1.3;color:var(--ink)}
+    .card-sub{font-size:17px;color:var(--muted)}
+  </style>
+  <div class="work-head"><h2 id="h-corporate">Corporate &amp; Institutional Campus Maps</h2><span class="count">11 maps</span></div>
+  <p class="work-blurb">Wayfinding and site maps illustrated for corporate and higher-education clients, translating architectural and aerial reference material into clear campus overviews.</p>
+  <div class="gallery">
+<figure class="card">
+  <button class="thumb" type="button" data-i="0" aria-label="Enlarge Regeneron Corporate Campus, Saratoga Springs, NY">
+    <img src="img/map01.jpg" width="1000" height="645" alt="Regeneron Corporate Campus, Saratoga Springs, NY" loading="lazy" decoding="async">
+  </button>
+  <figcaption><span class="card-title">Regeneron Corporate Campus</span><span class="card-sub">Saratoga Springs, NY</span></figcaption>
+</figure>
+<figure class="card">
+  <button class="thumb" type="button" data-i="1" aria-label="Enlarge Regeneron Corporate Campus, Tempel Lane">
+    <img src="img/map02.jpg" width="1000" height="533" alt="Regeneron Corporate Campus, Tempel Lane" loading="lazy" decoding="async">
+  </button>
+  <figcaption><span class="card-title">Regeneron Corporate Campus</span><span class="card-sub">Tempel Lane</span></figcaption>
+</figure>
+<figure class="card">
+  <button class="thumb" type="button" data-i="2" aria-label="Enlarge Regeneron Corporate Campus, Basking Ridge, NJ">
+    <img src="img/map03.jpg" width="1000" height="795" alt="Regeneron Corporate Campus, Basking Ridge, NJ" loading="lazy" decoding="async">
+  </button>
+  <figcaption><span class="card-title">Regeneron Corporate Campus</span><span class="card-sub">Basking Ridge, NJ</span></figcaption>
+</figure>
+<figure class="card">
+  <button class="thumb" type="button" data-i="3" aria-label="Enlarge Regeneron Corporate Campus — Detail View, Armonk, NY">
+    <img src="img/map04.jpg" width="1000" height="782" alt="Regeneron Corporate Campus — Detail View, Armonk, NY" loading="lazy" decoding="async">
+  </button>
+  <figcaption><span class="card-title">Regeneron Corporate Campus — Detail View</span><span class="card-sub">Armonk, NY</span></figcaption>
+</figure>
+<figure class="card">
+  <button class="thumb" type="button" data-i="4" aria-label="Enlarge Hudson Valley Community College, Branch Campus">
+    <img src="img/map05.jpg" width="1000" height="786" alt="Hudson Valley Community College, Branch Campus" loading="lazy" decoding="async">
+  </button>
+  <figcaption><span class="card-title">Hudson Valley Community College</span><span class="card-sub">Branch Campus</span></figcaption>
+</figure>
+<figure class="card">
+  <button class="thumb" type="button" data-i="5" aria-label="Enlarge Stephen F. Austin State University, DeWitt School of Nursing">
+    <img src="img/map06.jpg" width="1000" height="600" alt="Stephen F. Austin State University, DeWitt School of Nursing" loading="lazy" decoding="async">
+  </button>
+  <figcaption><span class="card-title">Stephen F. Austin State University</span><span class="card-sub">DeWitt School of Nursing</span></figcaption>
+</figure>
+<figure class="card">
+  <button class="thumb" type="button" data-i="6" aria-label="Enlarge Saint Louis University High School, Campus Building Detail">
+    <img src="img/map07.jpg" width="1000" height="677" alt="Saint Louis University High School, Campus Building Detail" loading="lazy" decoding="async">
+  </button>
+  <figcaption><span class="card-title">Saint Louis University High School</span><span class="card-sub">Campus Building Detail</span></figcaption>
+</figure>
+<figure class="card">
+  <button class="thumb" type="button" data-i="7" aria-label="Enlarge GCC Campus Map, Full Campus Overview">
+    <img src="img/map08.jpg" width="1000" height="581" alt="GCC Campus Map, Full Campus Overview" loading="lazy" decoding="async">
+  </button>
+  <figcaption><span class="card-title">GCC Campus Map</span><span class="card-sub">Full Campus Overview</span></figcaption>
+</figure>
+<figure class="card">
+  <button class="thumb" type="button" data-i="8" aria-label="Enlarge College Parking &amp; Circulation Map, Overhead View">
+    <img src="img/map09.jpg" width="1000" height="934" alt="College Parking &amp; Circulation Map, Overhead View" loading="lazy" decoding="async">
+  </button>
+  <figcaption><span class="card-title">College Parking &amp; Circulation Map</span><span class="card-sub">Overhead View</span></figcaption>
+</figure>
+<figure class="card">
+  <button class="thumb" type="button" data-i="9" aria-label="Enlarge Lake City Building Complex, Site Illustration">
+    <img src="img/map10.jpg" width="991" height="859" alt="Lake City Building Complex, Site Illustration" loading="lazy" decoding="async">
+  </button>
+  <figcaption><span class="card-title">Lake City Building Complex</span><span class="card-sub">Site Illustration</span></figcaption>
+</figure>
+<figure class="card">
+  <button class="thumb" type="button" data-i="10" aria-label="Enlarge Polk County Building Complex, Site Illustration">
+    <img src="img/map11.jpg" width="1000" height="532" alt="Polk County Building Complex, Site Illustration" loading="lazy" decoding="async">
+  </button>
+  <figcaption><span class="card-title">Polk County Building Complex</span><span class="card-sub">Site Illustration</span></figcaption>
+</figure>
+  </div>
+</section>
+
+<section class="work" id="districts" aria-labelledby="h-districts">
+  <style>
+    .work{max-width:1240px;margin:0 auto;padding:64px 24px 8px}
+    .work-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-bottom:2px solid var(--navy);padding-bottom:12px}
+    .work-head h2{font-family:var(--display);font-size:clamp(28px,3.4vw,38px);line-height:1.15;color:var(--navy);margin:0;text-wrap:balance}
+    .count{flex:none;font-size:16px;font-weight:600;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:99px;padding:4px 14px}
+    .work-blurb{font-size:19px;color:var(--muted);max-width:68ch;margin:16px 0 30px}
+    .gallery{columns:3 340px;column-gap:28px}
+    .card{break-inside:avoid;margin:0 0 28px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 1px 3px rgba(20,41,74,.07);transition:box-shadow .15s ease,transform .15s ease}
+    .card:hover{box-shadow:0 10px 26px rgba(20,41,74,.16);transform:translateY(-3px)}
+    .thumb{display:block;width:100%;padding:0;border:0;background:#ece8dc;cursor:zoom-in}
+    .thumb img{display:block;width:100%;height:auto}
+    .thumb:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+    .card figcaption{display:flex;flex-direction:column;gap:2px;padding:14px 18px 18px;border-top:3px solid var(--gold)}
+    .card-title{font-family:var(--display);font-weight:600;font-size:20px;line-height:1.3;color:var(--ink)}
+    .card-sub{font-size:17px;color:var(--muted)}
+  </style>
+  <div class="work-head"><h2 id="h-districts">Historic &amp; District Maps</h2><span class="count">4 maps</span></div>
+  <p class="work-blurb">Pictorial district maps designed for wayfinding and place identity, rendering streetscapes and building character across neighborhoods and historic areas.</p>
+  <div class="gallery">
+<figure class="card">
+  <button class="thumb" type="button" data-i="11" aria-label="Enlarge Nob Hill District Map, Albuquerque, NM">
+    <img src="img/map12.jpg" width="545" height="608" alt="Nob Hill District Map, Albuquerque, NM" loading="lazy" decoding="async">
+  </button>
+  <figcaption><span class="card-title">Nob Hill District Map</span><span class="card-sub">Albuquerque, NM</span></figcaption>
+</figure>
+<figure class="card">
+  <button class="thumb" type="button" data-i="12" aria-label="Enlarge Old Town District Map, Albuquerque, NM">
+    <img src="img/map13.jpg" width="763" height="569" alt="Old Town District Map, Albuquerque, NM" loading="lazy" decoding="async">
+  </button>
+  <figcaption><span class="card-title">Old Town District Map</span><span class="card-sub">Albuquerque, NM</span></figcaption>
+</figure>
+<figure class="card">
+  <button class="thumb" type="button" data-i="13" aria-label="Enlarge Uptown District Map, Albuquerque, NM">
+    <img src="img/map14.jpg" width="710" height="574" alt="Uptown District Map, Albuquerque, NM" loading="lazy" decoding="async">
+  </button>
+  <figcaption><span class="card-title">Uptown District Map</span><span class="card-sub">Albuquerque, NM</span></figcaption>
+</figure>
+<figure class="card">
+  <button class="thumb" type="button" data-i="14" aria-label="Enlarge Historic Homes District, Charleston, SC">
+    <img src="img/map15.jpg" width="1000" height="664" alt="Historic Homes District, Charleston, SC" loading="lazy" decoding="async">
+  </button>
+  <figcaption><span class="card-title">Historic Homes District</span><span class="card-sub">Charleston, SC</span></figcaption>
+</figure>
+  </div>
+</section>
+
+<section class="work" id="hospitality" aria-labelledby="h-hospitality">
+  <style>
+    .work{max-width:1240px;margin:0 auto;padding:64px 24px 8px}
+    .work-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-bottom:2px solid var(--navy);padding-bottom:12px}
+    .work-head h2{font-family:var(--display);font-size:clamp(28px,3.4vw,38px);line-height:1.15;color:var(--navy);margin:0;text-wrap:balance}
+    .count{flex:none;font-size:16px;font-weight:600;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:99px;padding:4px 14px}
+    .work-blurb{font-size:19px;color:var(--muted);max-width:68ch;margin:16px 0 30px}
+    .gallery{columns:3 340px;column-gap:28px}
+    .card{break-inside:avoid;margin:0 0 28px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 1px 3px rgba(20,41,74,.07);transition:box-shadow .15s ease,transform .15s ease}
+    .card:hover{box-shadow:0 10px 26px rgba(20,41,74,.16);transform:translateY(-3px)}
+    .thumb{display:block;width:100%;padding:0;border:0;background:#ece8dc;cursor:zoom-in}
+    .thumb img{display:block;width:100%;height:auto}
+    .thumb:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+    .card figcaption{display:flex;flex-direction:column;gap:2px;padding:14px 18px 18px;border-top:3px solid var(--gold)}
+    .card-title{font-family:var(--display);font-weight:600;font-size:20px;line-height:1.3;color:var(--ink)}
+    .card-sub{font-size:17px;color:var(--muted)}
+  </style>
+  <div class="work-head"><h2 id="h-hospitality">Hospitality &amp; Leisure Maps</h2><span class="count">2 maps</span></div>
+  <p class="work-blurb">Property and amenity maps illustrated for hotel and recreational clients.</p>
+  <div class="gallery">
+<figure class="card">
+  <button class="thumb" type="button" data-i="15" aria-label="Enlarge Waterfront Hotel Property Map, Charleston, SC">
+    <img src="img/map16.jpg" width="449" height="340" alt="Waterfront Hotel Property Map, Charleston, SC" loading="lazy" decoding="async">
+  </button>
+  <figcaption><span class="card-title">Waterfront Hotel Property Map</span><span class="card-sub">Charleston, SC</span></figcaption>
+</figure>
+<figure class="card">
+  <button class="thumb" type="button" data-i="16" aria-label="Enlarge Golf Course Overhead Map, Full Course Layout">
+    <img src="img/map17.jpg" width="1000" height="942" alt="Golf Course Overhead Map, Full Course Layout" loading="lazy" decoding="async">
+  </button>
+  <figcaption><span class="card-title">Golf Course Overhead Map</span><span class="card-sub">Full Course Layout</span></figcaption>
+</figure>
+  </div>
+</section>
+
+<footer class="foot">
+<style>
+  .foot{margin-top:56px;background:var(--navy-deep);color:#cdd7ec;position:relative;overflow:hidden}
+  .foot::before{content:"";position:absolute;inset:0;background:url(img/contours-light.svg) center/cover no-repeat;opacity:.8;pointer-events:none}
+  .foot-in{position:relative;max-width:900px;margin:0 auto;padding:52px 24px 56px;text-align:center}
+  .foot-in svg{width:72px;height:72px;color:#fff;display:block;margin:0 auto 12px}
+  .foot-name{font-family:var(--display);font-size:26px;font-weight:600;color:#fff;margin:0}
+  .foot-role{margin:2px 0 20px;font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-soft)}
+  .foot p{margin:0 0 12px;font-size:18px}
+  .foot a{color:#fff;text-decoration-color:var(--gold);text-underline-offset:4px}
+  .foot .fine{font-size:16px;color:#aebbd6;font-style:italic;max-width:56ch;margin:20px auto 0}
+</style>
+  <div class="foot-in">
+    <svg aria-hidden="true"><use href="#logo"/></svg>
+    <p class="foot-name">William Harris</p>
+    <p class="foot-role">Map Illustration</p>
+    <p>For inquiries or the full-resolution portfolio, contact <a href="mailto:will@williamharrismaps.com">will@williamharrismaps.com</a> or 734-564-9965.</p>
+    <p class="fine">Work produced during employment at Karpovage Creative, Inc. and JLR Maps, Inc., in collaboration with Michael Karpovage and Jean-Louis Rheault. Shared here with permission.</p>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Map viewer" hidden>
+<style>
+  .lb{position:fixed;inset:0;z-index:100;background:rgba(14,28,52,.95);display:flex;align-items:center;justify-content:center;padding:56px 72px 76px}
+  .lb[hidden]{display:none}
+  .lb img{max-width:100%;max-height:100%;object-fit:contain;border-radius:3px;box-shadow:0 25px 70px rgba(0,0,0,.55)}
+  .lb button{position:absolute;background:none;border:0;color:#fff;font-family:inherit;cursor:pointer;opacity:.85;line-height:1}
+  .lb button:hover{opacity:1}
+  .lb-close{top:12px;right:20px;font-size:42px;padding:4px 12px}
+  .lb-prev,.lb-next{top:50%;transform:translateY(-50%);font-size:54px;padding:12px 14px}
+  .lb-prev{left:6px} .lb-next{right:6px}
+  .lb-cap{position:absolute;left:0;right:0;bottom:20px;text-align:center;color:#f1ede3;font-size:18px;padding:0 24px}
+  .lb-cap small{display:block;color:#aebbd6;font-size:15px;margin-top:2px}
+  @media (max-width:640px){.lb{padding:56px 12px 84px}.lb-prev,.lb-next{top:auto;bottom:10px;transform:none;font-size:44px}.lb-prev{left:12px}.lb-next{right:12px}}
+</style>
+  <button class="lb-close" id="lbClose" type="button" aria-label="Close viewer">&times;</button>
+  <button class="lb-prev" id="lbPrev" type="button" aria-label="Previous map">&#8249;</button>
+  <img id="lbImg" alt="">
+  <button class="lb-next" id="lbNext" type="button" aria-label="Next map">&#8250;</button>
+  <div class="lb-cap" id="lbCap"></div>
+</div>
+
+<script>
+(function(){
+  var items=[].slice.call(document.querySelectorAll('.thumb'));
+  var lb=document.getElementById('lb'),img=document.getElementById('lbImg'),cap=document.getElementById('lbCap');
+  var cur=0,opener=null;
+  function show(i){
+    cur=(i+items.length)%items.length;
+    var t=items[cur],f=t.closest('figure'),im=t.querySelector('img');
+    img.src=im.currentSrc||im.src; img.alt=im.alt;
+    cap.innerHTML='';
+    cap.appendChild(document.createTextNode(f.querySelector('.card-title').textContent+', '+f.querySelector('.card-sub').textContent));
+    var s=document.createElement('small'); s.textContent=(cur+1)+' of '+items.length; cap.appendChild(s);
+  }
+  function open(i,el){opener=el;lb.hidden=false;document.body.style.overflow='hidden';show(i);document.getElementById('lbClose').focus();}
+  function close(){lb.hidden=true;document.body.style.overflow='';if(opener)opener.focus();}
+  items.forEach(function(t,i){t.addEventListener('click',function(){open(i,t)})});
+  document.getElementById('lbClose').addEventListener('click',close);
+  document.getElementById('lbPrev').addEventListener('click',function(){show(cur-1)});
+  document.getElementById('lbNext').addEventListener('click',function(){show(cur+1)});
+  lb.addEventListener('click',function(e){if(e.target===lb)close()});
+  document.addEventListener('keydown',function(e){
+    if(lb.hidden)return;
+    if(e.key==='Escape')close();
+    else if(e.key==='ArrowLeft')show(cur-1);
+    else if(e.key==='ArrowRight')show(cur+1);
+  });
+})();
+</script>
+</body>
+</html>
